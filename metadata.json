@@ -1,0 +1,7 @@
+{
+  "name": "VisionControl - AI Hand Gesture HCI",
+  "description": "A production-grade Human-Computer Interaction system using MediaPipe and React to control browser actions via real-time hand gesture recognition.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
